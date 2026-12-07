@@ -1,0 +1,2 @@
+D:\mibuhari\Courses\CPIT490\Practice\AndroidStudio\MysqlSample01Activity\app\build\intermediates\classes\debug
+D:\mibuhari\Courses\CPIT490\Practice\AndroidStudio\MysqlSample01Activity\app\build\intermediates\pre-dexed\debug\mysql-connector-java-3.0.17-ga-bin-d1d37ba01a98161f911beab7c6bd3c8d949fdfe2.jar
